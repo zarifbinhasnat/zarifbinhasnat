@@ -167,17 +167,6 @@ focused time per subject. Screenshots never leave the machine.
 
 ---
 
-<details>
-<summary><b>What I'm exploring next</b></summary>
-<br>
-
-- Spatiotemporal models for satellite time series (ConvLSTM vs temporal transformers)
-- Making small vision-language models good at Bangla script
-- Tag and QR systems that can be verified offline
-- Systems design for government services that have to work on slow networks and old phones
-
-</details>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,50:0F766E,100:0F2027&height=110&section=footer" width="100%" alt=""/>
 </p>

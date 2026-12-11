@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/zarifbinhasnat">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=640&lines=Building+software+for+the+city+I+live+in;Civic+tech+for+Dhaka%3A+traffic+apps%2C+plates%2C+signed+QR;Local-first+AI%3A+Bangla+OCR%2C+RAG%2C+on-device+models;Computer+vision+for+roads+and+rivers;Oracle+%C2%B7+.NET+%C2%B7+Angular+%C2%B7+FastAPI+%C2%B7+PyTorch" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=640&lines=Building+software+for+the+city+I+live+in;Civic+tech+for+Dhaka%3A+traffic+apps%2C+plates%2C+signed+QR;Local-first+AI%3A+Bangla+OCR%2C+RAG%2C+on-device+models;Computer+vision+for+roads+and+rivers;Python+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+React+Native+%C2%B7+PostgreSQL+%C2%B7+C%2B%2B" alt="Typing intro"/>
   </a>
 </p>
 
@@ -112,6 +112,8 @@ focused time per subject. Screenshots never leave the machine.
 
 | Project | What it is | Stack |
 |---|---|---|
+| [PPR-Bot](https://github.com/zarifbinhasnat/PPR-Bot) | Hand-built RAG chatbot over Bangladesh's Public Procurement Rules 2025. No LangChain: chunking, hybrid search, reranking and streaming all written from scratch. Gemini vision rescues a gazette full of legacy SutonnyMJ text. | Python, FastAPI, Gemini, SSE |
+| Dispatch *(private)* | Booking and dispatch platform for a private-hire car service: quotes from zones and tariffs, live booking states, swappable map and flight providers. | FastAPI, PostGIS, Redis, React, React Native |
 | Rickshaw Management System *(private)* | Registry for Dhaka's auto-rickshaws, built during my internship with Dhaka Metropolitan Police: signed-QR plates, division portal, print batches. | FastAPI, PostgreSQL |
 | [freqgen](https://github.com/zarifbinhasnat/freqgen) | Research: telling real images from AI-generated ones in the frequency domain. | Python, NumPy, FFT, Jupyter |
 | [PMVC-WNM](https://github.com/zarifbinhasnat/pmvc_wnm) | Phonetic multi-view co-training with noise modelling for Banglish emotion classification. | scikit-learn, pandas |
@@ -127,46 +129,16 @@ focused time per subject. Screenshots never leave the machine.
 
 ## Tech stack
 
-<p align="center"><b>Languages</b><br><br>
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,cs,swift,ts,js,html,css,bash&perline=10" alt="Languages"/>
-</p>
-
-<p align="center"><b>Backend and databases</b><br><br>
-  <img src="https://skillicons.dev/icons?i=dotnet,fastapi,nodejs,express,postgres,mysql,redis&perline=10" alt="Backend"/>
-  <br>
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logoColor=white" alt="Oracle"/>
-  <img src="https://img.shields.io/badge/EF%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="EF Core"/>
-  <img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostGIS"/>
-</p>
-
-<p align="center"><b>Frontend and mobile</b><br><br>
-  <img src="https://skillicons.dev/icons?i=angular,react,tailwind,vite,firebase&perline=10" alt="Frontend"/>
-  <br>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,js,react,postgres,c,cpp&perline=10" alt="Python, JavaScript, React, PostgreSQL, C, C++"/>
+  <br><br>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
   <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
-  <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet"/>
-  <img src="https://img.shields.io/badge/Swift%20for%20macOS-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
-</p>
-
-<p align="center"><b>AI, ML and computer vision</b><br><br>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn&perline=10" alt="ML"/>
-  <br>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-  <img src="https://img.shields.io/badge/Ultralytics%20YOLO-111F68?style=for-the-badge&logoColor=white" alt="Ultralytics YOLO"/>
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/Tesseract%20OCR-3C6EB4?style=for-the-badge&logoColor=white" alt="Tesseract"/>
-  <img src="https://img.shields.io/badge/Earth%20Engine-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Earth Engine"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
-</p>
-
-<p align="center"><b>Tools and infrastructure</b><br><br>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,nginx,linux,latex,arduino&perline=10" alt="Tools"/>
-  <br>
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
 </p>
 
 ---

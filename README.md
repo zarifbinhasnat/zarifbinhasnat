@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/zarifbinhasnat">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=640&lines=Building+software+for+the+city+I+live+in;Civic+tech+for+Dhaka%3A+registries%2C+plates%2C+signed+QR;Local-first+AI%3A+Bangla+OCR%2C+RAG%2C+on-device+models;Computer+vision+for+roads+and+rivers;Oracle+%C2%B7+.NET+%C2%B7+Angular+%C2%B7+FastAPI+%C2%B7+PyTorch" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=640&lines=Building+software+for+the+city+I+live+in;Civic+tech+for+Dhaka%3A+traffic+apps%2C+plates%2C+signed+QR;Local-first+AI%3A+Bangla+OCR%2C+RAG%2C+on-device+models;Computer+vision+for+roads+and+rivers;Oracle+%C2%B7+.NET+%C2%B7+Angular+%C2%B7+FastAPI+%C2%B7+PyTorch" alt="Typing intro"/>
   </a>
 </p>
 
@@ -20,7 +20,7 @@
 ## About me
 
 I'm a **final-year Computer Science and Engineering student (7th semester) at the Islamic University of Technology (IUT)**.
-Most of what I build starts from a problem I can see on Dhaka's streets: unregistered e-rickshaws, number plates no
+Most of what I build starts from a problem I can see on Dhaka's streets: unsafe roads, number plates no
 camera can read, laws people can't look up, rivers eating their banks. I like taking those all the way from a
 paper form or a messy dataset to something that runs in production.
 
@@ -28,8 +28,9 @@ paper form or a messy dataset to something that runs in production.
 class Zarif:
     university   = "Islamic University of Technology (IUT), CSE"
     semester     = "7th (final year)"
-    building_now = "A city-wide e-rickshaw registry: applications, bills, signed QR plates"
-    researching  = ["Riverbank erosion prediction", "Bangla plate datasets", "Real vs AI image spectra"]
+    building_now = "Hello DMP + RoadSmart: citizen, officer and control-room apps for DMP"
+    thesis       = "Predicting riverbank erosion in Bangladesh from satellite imagery"
+    researching  = ["Bangla plate datasets", "Real vs AI image spectra", "Banglish NLP"]
     believes_in  = ["local-first AI", "privacy by default", "Bangla as a first-class language"]
     off_screen   = ["origami", "bonsai", "fishkeeping", "gardening", "competitive programming"]
 ```
@@ -42,13 +43,13 @@ class Zarif:
 <tr>
 <td width="50%" valign="top">
 
-### DNCC E-Rickshaw Registry
-<sub><b>Private</b> · Oracle · .NET 10 · Angular · Ed25519</sub>
+### [Hello DMP + RoadSmart](https://github.com/AcerbicProjects/HelloDMP-RoadSmartIntegration)
+<sub>React · TypeScript · Vite · Leaflet · Playwright</sub>
 
-The registration system for battery rickshaws in Dhaka North: zone offices take paper applications, the system checks
-them, bills go out by SMS, and paid rickshaws get a printed plate with an **Ed25519-signed QR**. Anyone can scan a
-plate and see whether it is genuine and its live status. Hardened for the open internet (CSP with Trusted Types, CSRF,
-rate limits, encrypted personal data), with Bangla plate typography shaped through HarfBuzz.
+A working prototype of Dhaka Metropolitan Police's citizen app, extended with the **RoadSmart** road-safety proposal.
+Three views in one app: **citizen**, **traffic officer** and **control room**, in Bangla and English. HMAC-signed QR
+codes, SHA-256 photo fingerprints for evidence, offline support through a service worker, and 18 end-to-end flows plus
+WCAG accessibility scans in the test suite.
 
 </td>
 <td width="50%" valign="top">
@@ -86,8 +87,8 @@ line, a police-stop guide, and an evidence vault that seals recordings with SHA-
 <tr>
 <td width="50%" valign="top">
 
-### River Erosion (HydroMorph)
-<sub><b>Private, thesis</b> · SAM 3 · Google Earth Engine · ConvLSTM / U-Net</sub>
+### River Erosion (HydroMorph): my thesis
+<sub><b>Private, undergraduate thesis</b> · SAM 3 · Google Earth Engine · ConvLSTM / U-Net</sub>
 
 Predicting **riverbank erosion** on the Jamuna, Padma, Meghna, Teesta and Arial Khan from satellite imagery:
 SAM 3 and NDWI for water masks, then a spatiotemporal model for where the bank goes next.
@@ -111,12 +112,9 @@ focused time per subject. Screenshots never leave the machine.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [PPR-Bot](https://github.com/zarifbinhasnat/PPR-Bot) | Hand-built RAG chatbot over Bangladesh's Public Procurement Rules 2025. No LangChain: chunking, hybrid search, reranking and streaming all written from scratch. Gemini vision rescues a gazette full of legacy SutonnyMJ text. | Python, FastAPI, Gemini, SSE |
-| Dispatch *(private)* | Booking and dispatch platform for a private-hire car service: quotes from zones and tariffs, live booking states, swappable map and flight providers. | FastAPI, PostGIS, Redis, React, React Native |
-| Rickshaw Management System *(private)* | The first version of the plate registry, built during my internship with Dhaka Metropolitan Police: signed-QR plates, division portal, print batches. | FastAPI, PostgreSQL |
+| Rickshaw Management System *(private)* | Registry for Dhaka's auto-rickshaws, built during my internship with Dhaka Metropolitan Police: signed-QR plates, division portal, print batches. | FastAPI, PostgreSQL |
 | [freqgen](https://github.com/zarifbinhasnat/freqgen) | Research: telling real images from AI-generated ones in the frequency domain. | Python, NumPy, FFT, Jupyter |
 | [PMVC-WNM](https://github.com/zarifbinhasnat/pmvc_wnm) | Phonetic multi-view co-training with noise modelling for Banglish emotion classification. | scikit-learn, pandas |
-| [A better model for Dhaka City](https://github.com/zarifbinhasnat/a-better-model-for-dhaka-city) | Vehicle and plate detection pilot on Dhaka traffic video, with detector model-selection research (YOLO vs RF-DETR). | PyTorch, YOLO |
 | [Weavora](https://github.com/zarifbinhasnat/Weavora) | AI academic platform: course-specific RAG tutor, AI grading from marking schemes, real-time chat. (CSE 4510) | React, TypeScript, Tailwind, Firebase, Gemini |
 | [Bluecon](https://github.com/zarifbinhasnat/BlueCom) | Aquaculture farm and export management: traceability from farm to shipment, pricing, biosecurity alerts. (CSE 4508) | PostgreSQL, Express, React |
 | [ML Mentor](https://github.com/zarifbinhasnat/ml-mentor-progress) | A 112-concept machine-learning journey, one lesson a day, from the first neuron to inference stacks. | Python, PyTorch |
@@ -146,6 +144,7 @@ focused time per subject. Screenshots never leave the machine.
   <br>
   <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
   <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet"/>
   <img src="https://img.shields.io/badge/Swift%20for%20macOS-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift"/>
 </p>
 
@@ -166,6 +165,8 @@ focused time per subject. Screenshots never leave the machine.
 
 <p align="center"><b>Tools and infrastructure</b><br><br>
   <img src="https://skillicons.dev/icons?i=git,github,docker,nginx,linux,latex,arduino&perline=10" alt="Tools"/>
+  <br>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
 </p>
 
 ---

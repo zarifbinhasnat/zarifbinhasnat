@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/zarifbinhasnat">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=640&lines=Building+software+for+the+city+I+live+in;Civic+tech+for+Dhaka%3A+traffic+apps%2C+plates%2C+signed+QR;Local-first+AI%3A+Bangla+OCR%2C+RAG%2C+on-device+models;Computer+vision+for+roads+and+rivers;Python+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+React+Native+%C2%B7+PostgreSQL+%C2%B7+C%2B%2B" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=640&lines=Building+software+for+the+city+I+live+in;Civic+tech+for+Dhaka%3A+traffic+apps%2C+plates%2C+signed+QR;Local-first+AI%3A+Bangla+OCR%2C+RAG%2C+on-device+models;Computer+vision+for+roads+and+rivers;Traffic+flow+simulation+with+SUMO;Python+%C2%B7+JavaScript+%C2%B7+React+%C2%B7+React+Native+%C2%B7+PostgreSQL+%C2%B7+C%2B%2B" alt="Typing intro"/>
   </a>
 </p>
 
@@ -28,10 +28,10 @@ paper form or a messy dataset to something that runs in production.
 class Zarif:
     university   = "Islamic University of Technology (IUT), CSE"
     semester     = "7th (final year)"
-    building_now = "Hello DMP + RoadSmart: citizen, officer and control-room apps for DMP"
+    built        = "RoadSmart: the SRS and UI prototype for a DMP road-safety app"
     thesis       = "Predicting riverbank erosion in Bangladesh from satellite imagery"
-    researching  = ["Bangla plate datasets", "Real vs AI image spectra", "Banglish NLP"]
-    believes_in  = ["local-first AI", "privacy by default", "Bangla as a first-class language"]
+    researching  = ["Traffic flow simulation with SUMO", "Bangla plate datasets", "Real vs AI image spectra", "Banglish NLP"]
+    believes_in  = ["local-first AI", "privacy by default"]
     off_screen   = ["origami", "bonsai", "fishkeeping", "gardening", "competitive programming"]
 ```
 
@@ -43,13 +43,13 @@ class Zarif:
 <tr>
 <td width="50%" valign="top">
 
-### [Hello DMP + RoadSmart](https://github.com/AcerbicProjects/HelloDMP-RoadSmartIntegration)
-<sub>React · TypeScript · Vite · Leaflet · Playwright</sub>
+### [RoadSmart](https://github.com/AcerbicProjects/HelloDMP-RoadSmartIntegration)
+<sub>Requirements (SRS) + UI prototype · React · TypeScript · Vite · Leaflet</sub>
 
-A working prototype of Dhaka Metropolitan Police's citizen app, extended with the **RoadSmart** road-safety proposal.
-Three views in one app: **citizen**, **traffic officer** and **control room**, in Bangla and English. HMAC-signed QR
-codes, SHA-256 photo fingerprints for evidence, offline support through a service worker, and 18 end-to-end flows plus
-WCAG accessibility scans in the test suite.
+A road-safety app proposed for Dhaka Metropolitan Police. I wrote the **requirements** and built the **clickable UI**
+for its three sides: **citizens**, **traffic officers** and the **control room**, in Bangla and English. The prototype
+runs on sample data and shows every planned flow, from signed QR checks and photo evidence to offline use, with
+end-to-end and accessibility tests.
 
 </td>
 <td width="50%" valign="top">
@@ -155,19 +155,15 @@ focused time per subject. Screenshots never leave the machine.
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=zarifbinhasnat&bg_color=0D1117&color=C9D1D9&line=2DD4BF&point=FFFFFF&area=true&area_color=0F766E&hide_border=true" alt="Contribution graph"/>
+  <img width="100%" src="https://raw.githubusercontent.com/zarifbinhasnat/zarifbinhasnat/output/contributions.svg" alt="Contributions in the last year"/>
 </p>
 
-<details>
-<summary><b>Watch the snake eat my contributions</b></summary>
-<br>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zarifbinhasnat/zarifbinhasnat/output/github-snake-dark.svg"/>
     <img src="https://raw.githubusercontent.com/zarifbinhasnat/zarifbinhasnat/output/github-snake.svg" alt="Contribution snake"/>
   </picture>
 </p>
-</details>
 
 ---
 
